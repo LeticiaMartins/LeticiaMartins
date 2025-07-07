@@ -3,7 +3,7 @@
 <br>
 
 
-- 🎯 I´m currently **applying my knowledge as a Software Developer** at [Getronics](https://www.getronics.com/)
+- 🎯 I´m currently **applying my knowledge as a Software Developer** at [Keystle](https://www.keystle.com/)
 
 - 📫 How to reach me **lemartins.flag@gmail.com**
 
