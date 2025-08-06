@@ -3,7 +3,7 @@
 <br>
 
 
-- 🎯 I´m currently **applying my knowledge as a Software Developer** at [Keystle](https://www.keystle.com/)
+- 🎯 I´m currently **applying my knowledge as a Software Developer**
 
 - 📫 How to reach me **lemartins.flag@gmail.com**
 
