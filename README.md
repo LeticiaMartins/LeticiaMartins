@@ -10,8 +10,6 @@
 - 📄 Know about my experiences [https://linktr.ee/LeticiaMartinsCode](https://linktr.ee/LeticiaMartinsCode)
 <br>
 
-![visits](https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2FLeticiaMartins&s=30&c=740806&bg=00000000&no=3&ff=alien&tb=&ta=++Visitors+)
-
 <br>
 
 ## Check out my website!
@@ -30,16 +28,36 @@ Visit my personal website to explore my projects and more: [Leticia Martins - My
 	</p>
 <br>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,react,sass,tailwind,dotnet,cs,postman,aws,py,azure,discord,notion,visualstudio,vscode" />
-  </a>
+<div align="left">
+
+<p>
+  <sub><b>INSTITUTION</b></sub><br/>
+  <img src="https://img.shields.io/badge/Stone-Software_Engineer-00A859?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Backend_Development-007acc?style=for-the-badge" />
 </p>
 
-<br>
-<br>
+<p>
+  <sub><b>CORE ENGINE</b></sub><br/>
+  <img src="https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Payments-grey?style=flat-square" />
+</p>
 
-<a href="https://github.com/LeticiaMartins">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=leticiamartins&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="leticiamartins" />
-</a>
+<p>
+  <sub><b>WORKFLOW & TOOLS</b></sub><br/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" />
+</p>
+
+<br/>
+
+<h3><small>───</small> <i>Background Technologies</i></h3>
+<p>
+  <code>React</code> &nbsp; <code>Tailwind</code> &nbsp; <code>Python</code> &nbsp; <code>.NET</code> &nbsp; <code>C#</code> &nbsp; <code>Azure</code> &nbsp; <code>Angular</code> &nbsp; <code>Sass</code>
+</p>
+
+</div>
+
+<br>
