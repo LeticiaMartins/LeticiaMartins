@@ -17,6 +17,13 @@ Software Engineer at **Stone**, building backend and payments in Go. Computer Sc
   </picture>
 </p>
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/octocat-dark.svg" />
+    <img src="assets/octocat-light.svg" alt="My octocat, with a speech bubble about what I'm up to" />
+  </picture>
+</p>
+
 ## Featured projects
 
 <p>
