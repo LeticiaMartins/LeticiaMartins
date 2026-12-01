@@ -58,6 +58,13 @@ Visit my personal website to explore my projects and more: [Leticia Martins - My
   <code>React</code> &nbsp; <code>Tailwind</code> &nbsp; <code>Python</code> &nbsp; <code>.NET</code> &nbsp; <code>C#</code> &nbsp; <code>Azure</code> &nbsp; <code>Angular</code> &nbsp; <code>Sass</code>
 </p>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/top-langs-dark.svg" />
+  <img src="assets/top-langs-light.svg" alt="Most used languages" />
+</picture>
+
 </div>
 
 <br>
