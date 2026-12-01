@@ -7,7 +7,7 @@ import os
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 MESSAGES = [
-    "Shipping Pix and boleto in Go at Stone",
+    "Shipping payment methods in Go at Stone",
     "Night owl: 29 commits after midnight",
     "Studying Computer Science at UFABC",
     "Building Joga o Buquê on weekends",
