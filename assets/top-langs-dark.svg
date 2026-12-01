@@ -4,18 +4,18 @@
 <text x="24" y="34" font-size="15" font-weight="600" fill="#e6edf3">Most Used Languages</text>
 <clipPath id="bar"><rect x="24" y="50" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="50" width="191.86" height="8" fill="#e34c26"/>
-<rect x="215.36" y="50" width="38.50" height="8" fill="#663399"/>
-<rect x="253.37" y="50" width="30.50" height="8" fill="#f1e05a"/>
-<rect x="283.37" y="50" width="30.42" height="8" fill="#3178c6"/>
-<rect x="313.29" y="50" width="13.26" height="8" fill="#3572A5"/>
-<rect x="326.05" y="50" width="7.96" height="8" fill="#4F5D95"/>
-<rect x="333.51" y="50" width="7.53" height="8" fill="#7355dd"/>
-<rect x="340.54" y="50" width="6.94" height="8" fill="#b07219"/>
-<rect x="346.98" y="50" width="29.52" height="8" fill="#8b949e"/>
+<rect x="24.00" y="50" width="191.28" height="8" fill="#e34c26"/>
+<rect x="214.78" y="50" width="38.39" height="8" fill="#663399"/>
+<rect x="252.67" y="50" width="30.41" height="8" fill="#f1e05a"/>
+<rect x="282.58" y="50" width="30.33" height="8" fill="#3178c6"/>
+<rect x="312.41" y="50" width="14.30" height="8" fill="#3572A5"/>
+<rect x="326.21" y="50" width="7.93" height="8" fill="#4F5D95"/>
+<rect x="333.64" y="50" width="7.51" height="8" fill="#7355dd"/>
+<rect x="340.65" y="50" width="6.92" height="8" fill="#b07219"/>
+<rect x="347.07" y="50" width="29.43" height="8" fill="#8b949e"/>
 </g>
 <circle cx="29.0" cy="82" r="5" fill="#e34c26"/>
-<text x="40.0" y="86" font-size="12" fill="#e6edf3">HTML <tspan fill="#9198a1">54.4%</tspan></text>
+<text x="40.0" y="86" font-size="12" fill="#e6edf3">HTML <tspan fill="#9198a1">54.2%</tspan></text>
 <circle cx="205.0" cy="82" r="5" fill="#663399"/>
 <text x="216.0" y="86" font-size="12" fill="#e6edf3">CSS <tspan fill="#9198a1">10.8%</tspan></text>
 <circle cx="29.0" cy="106" r="5" fill="#f1e05a"/>
@@ -23,7 +23,7 @@
 <circle cx="205.0" cy="106" r="5" fill="#3178c6"/>
 <text x="216.0" y="110" font-size="12" fill="#e6edf3">TypeScript <tspan fill="#9198a1">8.5%</tspan></text>
 <circle cx="29.0" cy="130" r="5" fill="#3572A5"/>
-<text x="40.0" y="134" font-size="12" fill="#e6edf3">Python <tspan fill="#9198a1">3.6%</tspan></text>
+<text x="40.0" y="134" font-size="12" fill="#e6edf3">Python <tspan fill="#9198a1">3.9%</tspan></text>
 <circle cx="205.0" cy="130" r="5" fill="#4F5D95"/>
 <text x="216.0" y="134" font-size="12" fill="#e6edf3">PHP <tspan fill="#9198a1">2.1%</tspan></text>
 <circle cx="29.0" cy="154" r="5" fill="#7355dd"/>
