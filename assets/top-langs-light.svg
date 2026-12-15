@@ -4,11 +4,11 @@
 <text x="24" y="34" font-size="15" font-weight="600" fill="#1f2328">Most Used Languages</text>
 <clipPath id="bar"><rect x="24" y="50" width="352" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="50" width="186.07" height="8" fill="#e34c26"/>
-<rect x="209.57" y="50" width="37.40" height="8" fill="#663399"/>
-<rect x="246.47" y="50" width="32.62" height="8" fill="#3178c6"/>
-<rect x="278.58" y="50" width="29.56" height="8" fill="#f1e05a"/>
-<rect x="307.64" y="50" width="21.65" height="8" fill="#3572A5"/>
+<rect x="24.00" y="50" width="186.06" height="8" fill="#e34c26"/>
+<rect x="209.56" y="50" width="37.40" height="8" fill="#663399"/>
+<rect x="246.45" y="50" width="32.64" height="8" fill="#3178c6"/>
+<rect x="278.59" y="50" width="29.56" height="8" fill="#f1e05a"/>
+<rect x="307.65" y="50" width="21.65" height="8" fill="#3572A5"/>
 <rect x="328.80" y="50" width="7.53" height="8" fill="#4F5D95"/>
 <rect x="335.82" y="50" width="7.12" height="8" fill="#7355dd"/>
 <rect x="342.45" y="50" width="6.57" height="8" fill="#b07219"/>
